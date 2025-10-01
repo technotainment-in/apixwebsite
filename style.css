@@ -1,0 +1,186 @@
+/* SpaceX-style dark, minimal, cinematic, easy to edit */
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #060606;
+  color: #fff;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: rgba(14, 18, 23, 0.97);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.7rem 2rem;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+.red-x {
+  color: #ff2c2c;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  transition: background 0.18s, color 0.18s;
+}
+nav ul li a:hover, nav ul li a:focus {
+  background: #ff2c2c;
+  color: #fff;
+}
+
+.hero {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #060606 60%, #13151a 100%);
+  text-align: center;
+  padding: 3rem 1rem;
+}
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin: 0;
+}
+.hero-content .red-x {
+  font-size: 3.1rem;
+}
+.tagline {
+  font-size: 1.3rem;
+  margin-top: 1.2rem;
+  color: #ccc;
+}
+
+.brand-section {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  min-height: 320px;
+  background: #0d0e11;
+  margin: 0;
+  padding: 0;
+}
+.brand-section.reverse {
+  flex-direction: row-reverse;
+}
+.brand-image {
+  flex: 1;
+  min-width: 250px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(0.8) grayscale(0.1);
+}
+.brand-info {
+  flex: 1;
+  padding: 2.6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: rgba(22, 24, 29, 0.93);
+}
+.brand-info h2 {
+  font-size: 2rem;
+  margin: 0 0 1rem 0;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.brand-info p {
+  font-size: 1.12rem;
+  color: #e1e1e1;
+  margin: 0;
+}
+
+.contact-section {
+  background: #090a0e;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+.contact-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1.2rem;
+}
+.contact-section a {
+  color: #ff2c2c;
+  text-decoration: none;
+  margin: 0 0.5rem;
+  font-weight: 500;
+}
+.contact-section .social {
+  margin-top: 1rem;
+}
+.contact-section .social a {
+  margin-right: 1.1rem;
+}
+
+.footer {
+  background: #121217;
+  color: #888;
+  text-align: center;
+  padding: 1.6rem 0;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .brand-section {
+    flex-direction: column;
+    min-height: 0;
+  }
+  .brand-section.reverse {
+    flex-direction: column;
+  }
+  .brand-image, .brand-info {
+    min-width: 0;
+    width: 100vw;
+    padding: 2rem 1rem;
+  }
+}
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+  nav ul {
+    gap: 1rem;
+  }
+  .logo {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+  .brand-info h2 {
+    font-size: 1.3rem;
+  }
+  .contact-section h2 {
+    font-size: 1.3rem;
+  }
+}
